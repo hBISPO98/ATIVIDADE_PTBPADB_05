@@ -12,7 +12,7 @@ CREATE TABLE pessoa (
 --Questão 02. Altere a tabela pessoa e crie uma restrição utilizando a especificação unique ( A1, A2, …, Am) para os campos ID, nome e sobrenome.
 
 ALTER TABLE pessoa
-ADD CONSTRAINT uc_pessoa_identidade UNIQUE (id, nome, sobrenome);
+ADD CONSTRAINT ru_pessoa_identidade UNIQUE (id, nome, sobrenome);
 
 
 -- Questão 03. Altere a coluna idade da tabela pessoa e garanta que ela não receba valores nulos.
